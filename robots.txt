@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://premananth1.github.io/PremAnanth1/sitemap.xml
+Sitemap: https://premananthkaruppasamy.github.io/PremAnanth1/sitemap.xml
