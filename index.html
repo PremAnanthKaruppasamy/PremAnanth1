@@ -93,6 +93,14 @@
     .links a{color:#fff;text-decoration:none;border:1px solid #2d385f;padding:9px 13px;border-radius:999px}
     .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
     .card{background:#111831;border:1px solid #27304f;border-radius:16px;padding:22px}
+    .photo-gallery{margin-top:18px}
+    .photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:14px}
+    .photo-grid figure{margin:0;background:#0b1020;border:1px solid #27304f;border-radius:12px}
+    .photo-grid a{display:block;border-radius:12px 12px 0 0}
+    .photo-grid a:focus-visible{outline:2px solid #8fb3ff;outline-offset:3px}
+    .photo-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:inherit}
+    .photo-grid img[height="1280"]{object-position:center 65%}
+    .photo-grid figcaption{padding:8px 12px;color:#c5cbe0;font-size:.9rem}
     @media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:2.2rem}}
   </style>
 </head>
@@ -110,6 +118,7 @@
       <a href="https://www.researchgate.net/profile/Prem-Ananth-Karuppasamy" rel="me">ResearchGate</a>
       <a href="https://www.linkedin.com/in/prem-ananth-karuppasamy-86a31391" rel="me">LinkedIn</a>
       <a href="https://nmspacegrant.nmsu.edu/supported-research/index.html">NMSU / NM Space Grant</a>
+      <a href="#photo-gallery">Photos</a>
     </nav>
     <section class="card" style="margin-bottom:18px">
       <h2>About</h2>
@@ -122,6 +131,51 @@
       <article class="card"><h2>Expertise</h2><ul><li>Materials characterization</li><li>Failure analysis</li><li>Advanced materials processing</li><li>3D printing and manufacturing</li></ul></article>
       <article class="card"><h2>Affiliation</h2><p>New Mexico State University<br>Department of Mechanical & Aerospace Engineering</p></article>
       <article class="card"><h2>Research Identity</h2><p><strong>Primary name:</strong> Prem Ananth Karuppasamy<br><strong>Publication variants:</strong> K. Prem Ananth; Karuppasamy Prem Ananth</p></article>
+    </section>
+    <section id="photo-gallery" class="card photo-gallery" aria-labelledby="photo-heading">
+      <h2 id="photo-heading">Photo Gallery</h2>
+      <div class="photo-grid">
+        <figure>
+          <a href="photos/nasa-ames-exploration-center.webp"><img src="photos/nasa-ames-exploration-center.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Prem outside the entrance to the Ames Exploration Center"></a>
+          <figcaption>NASA Ames Exploration Center</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/nasa-ames-research-center.webp"><img src="photos/nasa-ames-research-center.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Prem beside the NASA Ames Research Center sign"></a>
+          <figcaption>NASA Ames Research Center</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/apple-park.webp"><img src="photos/apple-park.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Prem beside the Apple Park Visitor Center sign"></a>
+          <figcaption>Apple Park Visitor Center</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/google-campus.webp"><img src="photos/google-campus.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Prem beside the Google campus sign"></a>
+          <figcaption>Google campus</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/meta-campus.webp"><img src="photos/meta-campus.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Prem beside the Meta sign at 1 Hacker Way"></a>
+          <figcaption>Meta campus</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/harbor.webp"><img src="photos/harbor.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Prem on a boat with a passenger ship in the distance"></a>
+          <figcaption>On the water</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/times-square-portrait.webp"><img src="photos/times-square-portrait.webp" width="719" height="1280" loading="lazy" decoding="async" alt="Prem standing beneath the illuminated billboards in Times Square"></a>
+          <figcaption>Times Square at night</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/new-york-street.webp"><img src="photos/new-york-street.webp" width="718" height="1280" loading="lazy" decoding="async" alt="Prem crossing a city street in daylight"></a>
+          <figcaption>New York City</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/times-square.webp"><img src="photos/times-square.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Prem leaning on a railing under the Times Square billboards"></a>
+          <figcaption>Times Square</figcaption>
+        </figure>
+        <figure>
+          <a href="photos/brooklyn-bridge.webp"><img src="photos/brooklyn-bridge.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Prem on the Brooklyn Bridge with the Manhattan skyline behind him"></a>
+          <figcaption>Brooklyn Bridge</figcaption>
+        </figure>
+      </div>
     </section>
   </main>
 </body>
