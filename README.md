@@ -61,9 +61,9 @@ At New Mexico State University, my postdoctoral research focuses on:
 
 ## Official Website
 
-- [Professional Profile](https://premananth1.github.io/PremAnanth1/)
-- [Research & Projects](https://premananth1.github.io/PremAnanth1/research.html)
-- [Selected Publications](https://premananth1.github.io/PremAnanth1/publications.html)
+- [Professional Profile](https://premananthkaruppasamy.github.io/PremAnanth1/)
+- [Research & Projects](https://premananthkaruppasamy.github.io/PremAnanth1/research.html)
+- [Selected Publications](https://premananthkaruppasamy.github.io/PremAnanth1/publications.html)
 
 ## Academic & Professional Profiles
 
